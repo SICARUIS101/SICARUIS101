@@ -1,16 +1,41 @@
-## Hi there 👋
+# Hi, I'm Wency Viscaya
 
-<!--
-**SICARUIS101/SICARUIS101** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Full-Stack Developer | Front-End Focused | BSIT Student
 
-Here are some ideas to get you started:
+I'm a 21-year-old Information Technology student at **Cebu Technological University – Main Campus** with an interest in full-stack web development, particularly front-end development. I enjoy creating clean, responsive, and user-friendly interfaces while developing my knowledge of back-end technologies and database management.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## About Me
+
+- Currently pursuing a Bachelor of Science in Information Technology.
+- Focused on Front-End Development and User Interface Design.
+- Interested in building responsive and functional web applications.
+- Continuously improving my programming and problem-solving skills.
+- Working on academic and personal development projects.
+
+## Technical Skills
+
+**Frontend:** HTML, CSS, JavaScript, Bootstrap
+
+**Backend:** PHP, JavaScript
+
+**Database:** MySQL, Supabase
+
+**Mobile Development:** React Native, Expo
+
+**Development Tools:** Git, GitHub, Visual Studio Code
+
+## Featured Project
+
+**BangkaGo**
+
+An inter-island transportation and delivery platform designed to connect communities in Lapu-Lapu City and Olango Island.
+
+## Contact
+
+- **Email:** [wencyviscaya10@gmail.com](mailto:wencyviscaya10@gmail.com)
+- **Phone:** [09463441308](tel:09463441308)
+- **GitHub:** [SICARUS101](https://github.com/SICARUS101)
+
+---
+
+*Focused on building better interfaces and developing practical software solutions.*
