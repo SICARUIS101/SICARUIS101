@@ -6,7 +6,6 @@ I'm a 21-year-old Information Technology student at **Cebu Technological Univers
 
 ## About Me
 
-- Currently pursuing a Bachelor of Science in Information Technology.
 - Focused on Front-End Development and User Interface Design.
 - Interested in building responsive and functional web applications.
 - Continuously improving my programming and problem-solving skills.
